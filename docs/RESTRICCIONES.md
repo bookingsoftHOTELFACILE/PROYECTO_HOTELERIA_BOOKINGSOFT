@@ -21,7 +21,7 @@ Este documento especifica las **Restricciones** obligatorias definidas para el d
 - **Rama `main`**: Reservada **exclusivamente** para código listo para producción (100% funcional y probado). No se realizan commits directos a `main` salvo merge de releases autorizadas desde `develop`.
 - **Rama `develop`**: Rama base sobre la cual se integran todos los desarrollos funcionales.
 - **Ramas `feature/*`**: Ramas de características específicas con la nomenclatura `feature/<nombre-feature>` (ej. `feature/booking-validation`).
-- **Ramas `docs/*`**: Ramas de documentación con la nomenclatura `docs/<nombre-docs>` (ej. `docs/rfs-and-hus`).
+- **Ramas `docs/*`**: Ramas de documentación con la nomenclatura `docs/<nombre-docs>` (ej. `docs/formatos-markdown`).
 
 ---
 
